@@ -7,7 +7,9 @@ int main(void) {
     double a;
 
     scanf("%lf", &x);
+
     a = x / (pi * r) * 360.0;
+
     printf("%f", a);
 
     return 0;
